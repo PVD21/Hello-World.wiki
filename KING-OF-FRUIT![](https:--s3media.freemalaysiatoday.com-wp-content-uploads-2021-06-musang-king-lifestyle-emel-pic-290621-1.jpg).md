@@ -1,5 +1,3 @@
-KING OF FRUIT![](https://s3media.freemalaysiatoday.com/wp-content/uploads/2021/06/musang-king-lifestyle-emel-pic-290621-1.jpg)
-
 The durian is the edible fruit of several tree species belonging to the genus Durio. There are 30 recognised Durio species, at least nine of which produce edible fruit, with over 300 named varieties in Thailand and 100 in Malaysia, as of 1987. Durio zibethinus is the only species available in the international market, other species are sold in their local regions. It is native to Borneo and Sumatra.
 
 Named in some regions as the "king of fruits", the durian is distinctive for its large size, strong odour, and thorn-covered rind. The fruit can grow as large as 30 centimetres (12 inches) long and 15 cm (6 in) in diameter, and it typically weighs 1 to 3 kilograms (2 to 7 pounds). Its shape ranges from oblong to round, the colour of its husk green to brown, and its flesh pale yellow to red, depending on the species.
