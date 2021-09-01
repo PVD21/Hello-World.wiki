@@ -1,0 +1,35 @@
+**Flavour and odour**
+
+Sign informing that the durian fruit is not allowed inside Singapore's Mass Rapid Transit
+
+Sliced deep-fried durian in packages at a market in Thailand
+The unusual flavour and odour of the fruit have prompted many people to express diverse and passionate views ranging from deep appreciation to intense disgust. Writing in 1856, the British naturalist Alfred Russel Wallace provided a much-quoted description of the flavour of the durian:
+
+The five cells are silky-white within, and are filled with a mass of firm, cream-coloured pulp, containing about three seeds each. This pulp is the edible part, and its consistence and flavour are indescribable. A rich custard highly flavoured with almonds gives the best general idea of it, but there are occasional wafts of flavour that call to mind cream-cheese, onion-sauce, sherry-wine, and other incongruous dishes. Then there is a rich glutinous smoothness in the pulp which nothing else possesses, but which adds to its delicacy. It is neither acidic nor sweet nor juicy; yet it wants neither of these qualities, for it is in itself perfect. It produces no nausea or other bad effect, and the more you eat of it the less you feel inclined to stop. In fact, to eat Durians is a new sensation worth a voyage to the East to experience. ... as producing a food of the most exquisite flavour it is unsurpassed.
+
+Wallace described himself as being at first reluctant to try it because of the aroma, "but in Borneo I found a ripe fruit on the ground, and, eating it out of doors, I at once became a confirmed Durian eater". He cited one traveller from 1599:[b] "it is of such an excellent taste that it surpasses in flavour all other fruits of the world, according to those who have tasted it."He cites another writer: "To those not used to it, it seems at first to smell like rotten onions, but immediately after they have tasted it they prefer it to all other food. The natives give it honourable titles, exalt it, and make verses on it." Despite having tried many foods that are arguably more eccentric, Andrew Zimmern, host of Bizarre Foods, was unable to finish a durian upon sampling it, due to his intolerance of its strong taste.
+
+While Wallace cautions that "the smell of the ripe fruit is certainly at first disagreeable", later descriptions by Westerners are more graphic in detail. Novelist Anthony Burgess writes that eating durian is "like eating sweet raspberry blancmange in the lavatory". Travel and food writer Richard Sterling says:
+
+ its odor is best described as pig-excrement, turpentine and onions, garnished with a gym sock. It can be smelled from yards away. Despite its great local popularity, the raw fruit is forbidden from some establishments such as hotels, subways and airports, including public transportation in Southeast Asia.
+
+Other comparisons have been made with the civet, sewage, stale vomit, skunk spray and used surgical swabs. The wide range of descriptions for the odour of durian may have a great deal to do with the variability of durian odour itself. Durians from different species or clones can have significantly different aromas; for example, red durian (D. dulcis) has a deep caramel flavour with a turpentine odour while red-fleshed durian (D. graveolens) emits a fragrance of roasted almonds. Among the varieties of D. zibethinus, Thai varieties are sweeter in flavour and less odorous than Malay ones. The degree of ripeness has an effect on the flavour as well.
+
+In 2019, researchers from the Technical University of Munich identified ethanethiol and its derivatives as a reason for its fetid smell. However, the biochemical pathway by which the plant produces ethanethiol remained unclear such as the enzyme that releases ethanethiol.
+
+The fruit's strong smell led to its ban from the subway in Singapore; it is not used in many hotels because of its pungency.
+
+**Phytochemicals**
+
+Hundreds of phytochemicals responsible for durian flavour and aroma include diverse volatile compounds, such as esters, ketones, alcohols (primarily ethanol), and organosulfur compounds, with various thiols. Ethyl 2-methylbutanoate had the highest content among esters in a study of several varieties. Sugar content, primarily sucrose, has a range of 8-20% among different durian varieties. Durian flesh contains diverse polyphenols, especially myricetin, and various carotenoids, including a rich content of beta-carotene.
+
+People in Southeast Asia with frequent exposures to durian are able to easily distinguish the sweet-like scent of its ketones and esters from rotten or putrescine odours which are from volatile amines and fatty acids. Some individuals are unable to differentiate these smells and find this fruit noxious, whereas others find it pleasant and appealing.
+
+This strong odour can be detected half a mile away by animals, thus luring them. In addition, the fruit is highly appetising to diverse animals, including squirrels, mouse deer, pigs, sun bear, orangutan, elephants, and even carnivorous tigers. While some of these animals eat the fruit and dispose of the seed under the parent plant, others swallow the seed with the fruit, and then transport it some distance before excreting, with the seed being dispersed as a result. The thorny, armoured covering of the fruit discourages smaller animals; larger animals are more likely to transport the seeds far from the parent tree.
+
+**Ripeness and selection**
+
+A customer sniffs a durian before purchasing it.
+According to Larousse Gastronomique, the durian fruit is ready to eat when its husk begins to crack. However, the ideal stage of ripeness to be enjoyed varies from region to region in Southeast Asia and by species. Some species grow so tall that they can only be collected once they have fallen to the ground, whereas most cultivars of D. zibethinus are nearly always cut from the tree and allowed to ripen while waiting to be sold. Some people in southern Thailand prefer their durians relatively young when the clusters of fruit within the shell are still crisp in texture and mild in flavour. For some people in northern Thailand, the preference is for the fruit to be soft and aromatic. In Malaysia and Singapore, most consumers prefer the fruit to be as ripe and pungent in aroma as possible and may even risk allowing the fruit to continue ripening after its husk has already cracked open. In this state, the flesh becomes richly creamy, slightly alcoholic, the aroma pronounced and the flavour highly complex.
+
+The various preferences regarding ripeness among consumers make it hard to issue general statements about choosing a "good" durian. A durian that falls off the tree continues to ripen for two to four days, but after five or six days most would consider it overripe and unpalatable, although some Thais proceed from that point to cook it with palm sugar, creating a dessert called durian (or thurian) guan.
